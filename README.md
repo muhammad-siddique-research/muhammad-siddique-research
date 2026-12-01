@@ -6,9 +6,9 @@
 
 **Computational Economist · Data Scientist · Interdisciplinary Quantitative Researcher**
 
-*Econometric rigor · Computational intelligence · Evidence-based decisions*
+<a href="https://muhammad-siddique-research.github.io/"><img src="assets/research_profile_banner.svg" width="100%" alt="Economics × Computation — Theory-Informed Questions, Auditable Models, Evidence-Based Decision-Making and Policy Evaluation. Visit the professional website."></a>
 
-[**Professional Website**](https://muhammad-siddique-research.github.io/) &nbsp;·&nbsp; [**Google Scholar**](https://scholar.google.com/citations?user=0Dthp5IAAAAJ) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/muhammad-siddique-phd-72954785/)
+[**Professional Website**](https://muhammad-siddique-research.github.io/) &nbsp;·&nbsp; [**Explore Research**](https://muhammad-siddique-research.github.io/#projects) &nbsp;·&nbsp; [**Academic Foundation**](https://muhammad-siddique-research.github.io/#academic-foundation)
 
 </div>
 
