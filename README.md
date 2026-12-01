@@ -1,14 +1,8 @@
 <div align="center">
 
-<a href="https://muhammad-siddique-research.github.io/"><img src="assets/ms-global-research-logo.webp" width="104" alt="MS — Artificial Intelligence, Economics and Global Research"></a>
+<a href="https://muhammad-siddique-research.github.io/"><img src="assets/research_profile_banner.svg" width="100%" alt="Muhammad Siddique, PhD — Computational Economist, Data Scientist, Interdisciplinary Quantitative Researcher. Economics × Computation. Visit my professional website."></a>
 
-# Muhammad Siddique, PhD
-
-**Computational Economist · Data Scientist · Interdisciplinary Quantitative Researcher**
-
-<a href="https://muhammad-siddique-research.github.io/"><img src="assets/research_profile_banner.svg" width="100%" alt="Economics × Computation — Theory-Informed Questions, Auditable Models, Evidence-Based Decision-Making and Policy Evaluation. Visit the professional website."></a>
-
-[**Professional Website**](https://muhammad-siddique-research.github.io/) &nbsp;·&nbsp; [**Explore Research**](https://muhammad-siddique-research.github.io/#projects) &nbsp;·&nbsp; [**Academic Foundation**](https://muhammad-siddique-research.github.io/#academic-foundation)
+[**Explore Research**](https://muhammad-siddique-research.github.io/#projects) &nbsp;·&nbsp; [**Academic Foundation**](https://muhammad-siddique-research.github.io/#academic-foundation)
 
 </div>
 
