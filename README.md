@@ -1,106 +1,130 @@
 <div align="center">
 
-<img src="assets/research_profile_banner.svg" alt="Computational Economics and Artificial Intelligence research portfolio" width="100%">
+<a href="https://muhammad-siddique-research.github.io/"><img src="assets/ms-global-research-logo.webp" width="104" alt="MS — Artificial Intelligence, Economics and Global Research"></a>
 
 # Muhammad Siddique, PhD
 
-**Computational Economist · Educational Data Science & AI/ML Researcher · Interdisciplinary Quantitative Researcher**
+**Computational Economist · Data Scientist · Interdisciplinary Quantitative Researcher**
 
-AI in Education · Economics of AI · Learning Analytics · Causal Inference
+*Econometric rigor · Computational intelligence · Evidence-based decisions*
 
-[**Google Scholar**](https://scholar.google.com/citations?user=0Dthp5IAAAAJ) · [**LinkedIn**](https://www.linkedin.com/in/muhammad-siddique-phd-72954785/) · [**Research Projects**](#selected-research) · [**Methods & Tools**](#analytical-expertise)
+[**Professional Website**](https://muhammad-siddique-research.github.io/) &nbsp;·&nbsp; [**Google Scholar**](https://scholar.google.com/citations?user=0Dthp5IAAAAJ) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/muhammad-siddique-phd-72954785/)
 
 </div>
 
 ---
 
-## Research identity
+## Research Profile
 
-I conduct **interdisciplinary quantitative research** at the intersection of **Computational Economics, Educational Data Science, and Responsible AI/ML**. Integrating economic theory with **Advanced Econometrics, Statistical Learning, and Explainable AI**, I investigate human capital development, student outcomes, and institutional performance. My work connects substantive research questions with rigorous measurement, reproducible computation, robust inference, and transparent predictive evaluation—producing evidence relevant to academic scholarship, educational improvement, and public policy. I am particularly interested in **AI in Education and the Economics of AI**, including their implications for learning, human capital, and institutional decision-making.
+My work integrates **Econometrics, Artificial Intelligence, Statistical Learning, and Computational Research** to develop reliable models and actionable evidence for socioeconomic, educational, financial, and institutional decision-making.
 
-My expertise spans **Econometric Modeling, Quantitative Research Design, Machine Learning, and Causal Inference methodology**, with focused applications in **Learning Analytics, Educational Assessment, Student Success, and Institutional Research and Effectiveness**. I develop end-to-end analytical workflows encompassing data validation, model specification, sensitivity analysis, out-of-sample testing, and interpretable reporting. Across research settings, I evaluate bias, confounding, uncertainty, and generalizability, maintaining a clear distinction between **statistical association, prediction, and causal evidence**.
+With a PhD in Economics and over a decade of experience spanning university teaching, quantitative research, and academic mentorship, I combine disciplinary scholarship with applied data science, reproducible analytical workflows, and responsible AI. My research emphasizes methodological rigor, transparent model validation, and the distinction between prediction, statistical association, and causal evidence.
 
-**Academic foundation.** PhD in Economics; EdD with a Computer Science specialization at Judson University (**expected December 2026**); visiting doctoral research fellowship at **Indiana University Bloomington (2022)**. My background also includes [peer-reviewed Applied Economics scholarship](https://scholar.google.com/citations?user=0Dthp5IAAAAJ), university-level teaching, curriculum development, and research mentorship.
+| Core expertise | Research applications |
+|:---|:---|
+| **Computational Economics** | International Trade, Economic Modeling, Financial Risk, Health Economics, Economics of AI |
+| **Data Science & AI/ML** | Statistical Learning, Predictive Analytics, Explainable AI, Forecasting |
+| **Interdisciplinary Research** | Educational & Learning Analytics, Institutional Research, Program Evaluation, Public Policy |
 
-> **Research orientation:** Build models that are useful, assumptions that are inspectable, and conclusions that remain defensible under scrutiny.
+## Academic Foundation
 
-## U.S. research program | 2026–2027
+- **PhD in Economics** — NCBA&E, Pakistan (2026).
+- **EdD, Computer Science specialization** — Judson University, Illinois (expected December 2026).
+- **Visiting Doctoral Research Fellow** — Indiana University Bloomington (2021–2022), funded by the Higher Education Commission of Pakistan through IRSIP.
 
-**Publication standard:** New U.S. studies are developed for defensible peer-reviewed journal publication, with verified novelty, genuine public data, rigorous estimation, reproducibility, and explicit policy relevance. Journal acceptance and immigration outcomes are **not presumed**. [Read the publication and national-impact framework](research-standards/JOURNAL_PUBLICATION_AND_NATIONAL_IMPACT.md).
+## Selected Computational Research
 
+Representative public repositories demonstrating empirical research, predictive modeling, data engineering, and scientific computing. Each project documents its evidence scope and limitations.
 
-**Forward research priority:** emerging U.S. challenges in **AI in Education, the Economics of AI, Institutional Research, and Healthcare Access**. New empirical papers will use **authentic, citable U.S. public-sector datasets**, documented source vintages, transparent reproducibility checks, and explicit inferential limits. *The studies below are protocols, not completed analyses or research findings.*
+| Research project | Methods & contribution |
+|:---|:---|
+| [**The Science of Student Thriving**](https://github.com/muhammad-siddique-research/higher-ed-flourishing-prediction-ml-xai) | Educational Data Science; original survey of **156 respondents**, HC3-robust econometrics, ML benchmarking and held-out SHAP. Working research; restricted individual-level records. |
+| [**When Early Signals Travel — OULAD**](https://github.com/muhammad-siddique-research/oulad-explainable-ai-student-risk) | Learning Analytics; **24,835 learners** in the reported historical day-28 cohort. Cross-course academic-risk prediction and calibration; independent source-data rerun pending. |
+| [**The Price of Care**](https://github.com/muhammad-siddique-research/price-of-care-health-economics) | Computational Health Economics; **20,190 historical RAND HIE observations**. Poisson, NB2, hurdle models and predictive benchmarking; exploratory, noncausal analysis. |
+| [**Corporate Bankruptcy Prediction**](https://github.com/muhammad-siddique-research/financial-risk-ai) | Financial Risk Analytics; interpretable classification, ensemble ML and model explanation. |
+| [**Network Fragility & Macroprudential Resilience**](https://github.com/muhammad-siddique-research/systemic-causal-gnn) | Computational Economics; network stress testing, graph-based prediction and Double ML. Synthetic network experiments; no observed-bank causal effects claimed. |
+| [**E-Commerce Purchase Intention**](https://github.com/muhammad-siddique-research/ecommerce-purchase-prediction-ml) | Applied Data Science; **12,330 shopping sessions**, classification benchmarks and split-specific predictive evaluation. |
+| [**Medicare Claims Integrity Lab**](https://github.com/muhammad-siddique-research/medicare-claims-an-innovtive-research) | Research Data Engineering; claims-granularity measurement checks and synthetic validation experiments, not observed patient claims. |
 
-| U.S. research track | Official data foundation | Current stage |
-|:---|:---|:---|
-| [**AI in U.S. Schools: Adoption, Governance & Equity**](us-studies/01_ai_in_education.md) | [NCES School Pulse Panel](https://nces.ed.gov/surveys/spp/results.asp) — reported school AI policies, training and perceptions | Research protocol; source data not yet independently extracted |
-| [**Economics of AI: Business Adoption & Labor Adjustment**](us-studies/02_economics_of_ai.md) | [Census Business Trends and Outlook Survey](https://www.census.gov/hfp/btos/data), with optional official BLS series | Research protocol; no measured AI employment effect claimed |
-| [**U.S. Healthcare Access, Need & Geographic Variation**](us-studies/03_health_access.md) | [CMS Medicare geographic variation](https://data.cms.gov/tools/geographic-variation-in-standardized-medicare-spending-state) + [CDC PLACES](https://www.cdc.gov/places/) | Research protocol + [reproducible CDC data-audit starter](us-studies/cdc_places_pilot/README.md) |
-| [**Institutional Effectiveness & Student Outcomes**](us-studies/04_institutional_research.md) | [NCES IPEDS](https://nces.ed.gov/ipeds/) + [College Scorecard](https://collegescorecard.ed.gov/data/) | Research protocol; not an AI-treatment evaluation |
+**International Economics research:** Trade network durability, export opportunity intelligence, product-level trade measurement, export diversification, and shock resilience. Additional manuscripts and research repositories are in development or under restricted access.
 
-**First executed U.S. aggregate evidence:** [**Manuscript 01 — Postsecondary Retention & Institutional Composition (2021–2024)**](us-studies/05_us_postsecondary_retention_empirical_note.md). The study uses authentic published NCES national counts and reports validated descriptive decompositions; it is **not** an institution-level causal or AI/ML study and is **not yet journal-ready**.
+[Explore all public repositories](https://github.com/muhammad-siddique-research?tab=repositories) · [Selected scholarly publications](https://muhammad-siddique-research.github.io/#publications)
 
-[**U.S. research agenda & priorities**](US_RESEARCH_PROGRAM.md) · [**NCES U.S. AI-in-schools benchmarks**](us-studies/NCES_SPP_SOURCE_BENCHMARKS.md) · [**Evidence standards**](research-standards/EVIDENCE_POLICY.md) · [**CDC real-data ingestion starter**](us-studies/cdc_places_pilot/README.md)
+## Analytical & Computational Expertise
+
+### Advanced Quantitative & Computational Methods
+
+- Econometric Modeling & Causal Inference
+- Machine Learning & Explainable AI
+- Predictive Analytics & Forecasting
+- Computational Modeling & Simulation
+- Research Design & Robust Inference
+- Data Engineering & Reproducible Analytics
+
+### Research & Analytics Technologies
+
+| Area | Technologies |
+|:---|:---|
+| **Programming & Databases** | Python · R · SQL |
+| **Econometrics & Statistics** | Stata · SPSS · EViews |
+| **AI/ML & Scientific Computing** | scikit-learn · XGBoost · NumPy · pandas · SHAP |
+| **Business Intelligence & Visualization** | Power BI · Tableau · Advanced Excel |
+| **Research & Reproducibility** | Git · GitHub · Jupyter · Google Colab |
+
+<details>
+<summary><strong>Research methodology & evidence standards</strong></summary>
+
+<br>
+
+<img src="assets/econometrics_xai_research_workflow.svg" width="100%" alt="Research workflow from design and measurement to robust econometrics, machine learning and interpretation">
+
+My approach connects theory, measurement, identification, estimation, validation, and interpretation. I use appropriate baselines, leakage-aware evaluation, sensitivity analysis, and explicit documentation of data limitations. Predictive feature attribution is not treated as causal identification.
+
+[Research evidence policy](research-standards/EVIDENCE_POLICY.md) · [Publication and research-impact framework](research-standards/JOURNAL_PUBLICATION_AND_NATIONAL_IMPACT.md)
+
+</details>
+
+## Professional Achievements & Scholarly Engagement
+
+| Area | Selected achievements |
+|:---|:---|
+| **Research Funding & Honors** | HEC–IRSIP Visiting Doctoral Research Fellowship (US$15,300); Teaching Excellence Award (2015) |
+| **Academic & Research Service** | University teaching, BS/MBA research mentorship, curriculum development, academic administration, EURAXESS research mentoring program |
+| **Scholarly Reviewing** | CV-reported manuscript and conference reviewing for Renewable Energy, Spectrum of Engineering Sciences, Springer Nature journals, IEEE and AMIA-affiliated proceedings |
+| **Applied Analytics Experience** | Business Intelligence & Financial Analysis — APS Data Technologies (2026); Credit Risk & Portfolio Analytics — GM Financial (2023) |
+| **Professional Credentials** | Google Advanced Data Analytics, Data Analytics, Business Intelligence and AI Professional Certificates; University of Virginia — The Economics of AI; IE Business School — Globalization, Economic Growth and Stability |
+
+Achievements and professional credentials are reported in my updated CV. Individual credential verification links remain pending. See my [professional website](https://muhammad-siddique-research.github.io/#achievements) for additional affiliations and recognition.
+
+## Research Agenda | U.S. Applications
+
+My ongoing research agenda investigates the economic and educational implications of AI, institutional effectiveness, human capital, and healthcare access using documented public-sector data.
+
+<details>
+<summary><strong>Explore the U.S. research program, study protocols and evidence checkpoints</strong></summary>
+
+<br>
+
+| Research direction | Study status |
+|:---|:---|
+| [AI in U.S. Schools: Adoption, Governance & Equity](us-studies/01_ai_in_education.md) | Research protocol; source data not yet independently extracted |
+| [Economics of AI: Business Adoption & Labor Adjustment](us-studies/02_economics_of_ai.md) | Research protocol; no measured employment effect claimed |
+| [U.S. Healthcare Access, Need & Geographic Variation](us-studies/03_health_access.md) | Research protocol and [CDC data-audit starter](us-studies/cdc_places_pilot/README.md) |
+| [Institutional Effectiveness & Student Outcomes](us-studies/04_institutional_research.md) | Research protocol; not an AI-treatment evaluation |
+| [Postsecondary Retention & Institutional Composition](us-studies/05_us_postsecondary_retention_empirical_note.md) | Executed aggregate descriptive analysis of NCES national counts; not causal or journal-ready |
+
+[Full U.S. research agenda](US_RESEARCH_PROGRAM.md) · [NCES AI-in-schools source benchmarks](us-studies/NCES_SPP_SOURCE_BENCHMARKS.md)
+
+</details>
 
 ---
 
-## Selected research
-
-The following are **existing scholarly and computational projects**. Their documented evidence status is preserved: an exploratory historical analysis, an original survey, an archived research report, and a synthetic experiment are not interchangeable. The new U.S. research protocols above are **not** presented as completed analyses.
-
-### Educational Data Science & Learning Analytics
-
-| Project | Research focus & demonstrated scope |
-|:---|:---|
-| [**The Science of Student Thriving**](https://github.com/muhammad-siddique-research/higher-ed-flourishing-prediction-ml-xai) | Original undergraduate survey (**152 complete cases**); HC3-Robust Regression, repeated ML benchmarking, and held-out Tree SHAP. *Collaborative working manuscript; individual-level data are not public.* |
-| [**When Early Signals Travel — OULAD**](https://github.com/muhammad-siddique-research/oulad-explainable-ai-student-risk) | **24,835 learners** in the reported historical day-28 cohort; cross-course academic-risk prediction and calibration. *Archived research outputs; a complete independent source-data rerun remains outstanding.* |
-
-### Computational Economics & International Trade
-
-| Project | Research focus & demonstrated scope |
-|:---|:---|
-| [**Global Trade Network Durability**](https://github.com/muhammad-siddique-research/global-trade-network-durability) | **74,684 link-year observations** from CEPII BACI; network persistence, Econometric association, and out-of-time export-retention screening. *Unpublished working research; partial replication checkpoints.* |
-| [**International Trade Unit-Value Analytics**](https://github.com/muhammad-siddique-research/international-trade-unit-value-analytics) | **2.62 million matched bilateral-product links**; fixed-reference measurement, sample-support sensitivity, and robust statistical quality assurance. *Unpublished working research.* |
-| [**Pakistan Export Opportunity Intelligence**](https://github.com/muhammad-siddique-research/pakistan-export-opportunity-intelligence) | Public-source BACI assessment of potential product–destination entries, with a **79,004-pair holdout cohort** and Logistic-versus-Boosting evaluation. *Working empirical research; not a causal policy evaluation.* |
-| [**Export Diversification & Shock Resilience**](https://github.com/muhammad-siddique-research/export-diversification-shock-resilience) | HS4 product-market entry and cross-period prediction; **20,005 observations** in the 2024 holdout. *Unpublished working study.* |
-
-### Health Economics, Financial Risk & Computational Systems
-
-| Project | Research focus & demonstrated scope |
-|:---|:---|
-| [**The Price of Care — Beyond Poisson**](https://github.com/muhammad-siddique-research/price-of-care-health-economics) | **20,190 historical RAND HIE observations**; Poisson HC3, NB2, hurdle likelihoods, and Gradient-Boosted Poisson prediction. Demonstrates **model-sensitive inference**; results are *exploratory and noncausal*. |
-| [**Medicare Claims Integrity Lab**](https://github.com/muhammad-siddique-research/medicare-claims-an-innovtive-research) | Claims-granularity measurement checks, count Econometrics, and Monte Carlo validation. *Demonstrated on synthetic examples; not real patient claims analysis.* |
-| [**Corporate Bankruptcy Prediction**](https://github.com/muhammad-siddique-research/financial-risk-ai) | Financial distress classification using company indicators, ensemble Machine Learning, and SHAP-based model interpretation. |
-| [**Network Fragility & Macroprudential Resilience**](https://github.com/muhammad-siddique-research/systemic-causal-gnn) | Network clearing, GAT–GRU prediction, cross-fitted Double Machine Learning, and stress simulations. *Network and intervention results are synthetic, not observed-bank policy effects.* |
-
-**Additional work:** [E-Commerce Purchase Intention](https://github.com/muhammad-siddique-research/ecommerce-purchase-prediction-ml) · [Trade Data Reliability & XAI](https://github.com/muhammad-siddique-research/pakistan-trade-data-reliability-xai) · [All repositories](https://github.com/muhammad-siddique-research?tab=repositories)
-
-## Analytical expertise
-
-| Research capability | Methods, tools & evaluation priorities |
-|:---|:---|
-| **Applied Econometrics & Causal Inference** | Robust and clustered inference when identifiable; Panel-Data Models; Poisson/NB2/hurdle counts; interaction analysis; Double Machine Learning; identification diagnostics; sensitivity and falsification checks. |
-| **Machine Learning & Statistical Learning** | Regularized Models; Random Forest; Gradient Boosting and XGBoost; graph-based prediction; leakage-aware grouped and temporal holdouts; calibration and uncertainty assessment. |
-| **Explainable AI & Responsible Analytics** | SHAP, permutation feature importance, subgroup diagnostics, interpretability stability, provenance audits, and the explicit separation of predictive attribution from causal mechanisms. |
-| **Computational Research Engineering** | **Python**, pandas, NumPy, statsmodels, scikit-learn, PyTorch, SQL, **Stata**, **SPSS**, **EViews**, Jupyter, Git/GitHub, automated tests, and documented reproducible pipelines. |
-| **Economic & Policy Applications** | International Trade, Trade Networks, Export Diversification, Financial Risk, Healthcare Utilization, Educational Outcomes, and policy evaluation design. |
-
-### How I approach evidence
-
-<img src="assets/econometrics_xai_research_workflow.svg" alt="Research workflow connecting research design, data governance, robust econometrics, predictive machine learning and explainability" width="100%">
-
-**Theory → Measurement → Identification → Estimation → Validation → Interpretation.** Econometric significance, predictive accuracy, and causal identification answer different questions. I benchmark alternative specifications, document uncertainty and data limitations, and distinguish **published scholarship, working research, genuine historical datasets, and synthetic computational experiments**.
-
-## Academic research, institutional analytics & university teaching
-
-My PhD in Economics, EdD specialization in Computer Science (**expected December 2026**), and university teaching experience support three complementary professional directions: **Postdoctoral Researcher / Research Scientist** in Computational Economics, Educational Data Science, and AI in Education; **Institutional Researcher / Educational Data Scientist** focusing on student success, Learning Analytics, assessment, and institutional effectiveness; and **University Lecturer / Instructor** combining interdisciplinary teaching with applied research.
-
-**Teaching interests** include **Economics of AI, AI in Education, Educational Data Science, Learning Analytics, and Applied AI/ML**, alongside relevant courses in Economics, Econometrics, and Quantitative Methods. I welcome research and teaching collaborations that examine the educational and economic implications of AI and translate rigorous evidence into improved learning and institutional decision-making.
-
 <div align="center">
 
-**Rigorous methods · Reproducible evidence · Responsible interpretation**
+**Research & Professional Collaboration**
 
-[**Explore my repositories**](https://github.com/muhammad-siddique-research?tab=repositories) · [**Read my publications**](https://scholar.google.com/citations?user=0Dthp5IAAAAJ) · [**Connect on LinkedIn**](https://www.linkedin.com/in/muhammad-siddique-phd-72954785/)
+Open to interdisciplinary research, computational economics, applied analytics, and educational data science collaborations.
+
+[Website](https://muhammad-siddique-research.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=0Dthp5IAAAAJ) · [LinkedIn](https://www.linkedin.com/in/muhammad-siddique-phd-72954785/) · [Repositories](https://github.com/muhammad-siddique-research?tab=repositories)
 
 </div>
