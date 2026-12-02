@@ -32,6 +32,7 @@ Representative public repositories demonstrating empirical research, predictive 
 
 | Research project | Methods & contribution |
 |:---|:---|
+| [**The Economics of Instructional Attention**](research-projects/equity-aware-instructional-attention/README.md) | Educational Equity, Institutional Research & Responsible AI; **303 California districts, 267,611 represented students**. HC3 econometrics, fractional logit, nested ML validation and capacity-limited review; proposed teacher-controlled robotic assistance, not an evaluated intervention. |
 | [**The Science of Student Thriving**](https://github.com/muhammad-siddique-research/higher-ed-flourishing-prediction-ml-xai) | Educational Data Science; original survey of **156 respondents**, HC3-robust econometrics, ML benchmarking and held-out SHAP. Working research; restricted individual-level records. |
 | [**When Early Signals Travel — OULAD**](https://github.com/muhammad-siddique-research/oulad-explainable-ai-student-risk) | Learning Analytics; **24,835 learners** in the reported historical day-28 cohort. Cross-course academic-risk prediction and calibration; independent source-data rerun pending. |
 | [**The Price of Care**](https://github.com/muhammad-siddique-research/price-of-care-health-economics) | Computational Health Economics; **20,190 historical RAND HIE observations**. Poisson, NB2, hurdle models and predictive benchmarking; exploratory, noncausal analysis. |
