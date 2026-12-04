@@ -28,7 +28,14 @@ With a PhD in Economics and over a decade of experience spanning university teac
 
 ## Selected Computational Research
 
-Representative public repositories demonstrating empirical research, predictive modeling, data engineering, and scientific computing. Each project documents its evidence scope and limitations.
+### Featured International Economics Research
+
+<a href="https://muhammad-siddique-research.github.io/#eu-production-networks"><img src="assets/eu-production-networks-banner.svg" width="100%" alt="When Precision Misleads — 65.27 million raw trade records, 12 EU economies, 19 manufacturing industries and 27 supplier sectors"></a>
+
+**When Precision Misleads — Measuring Imported-Input Variety Exposure in European Production Networks.** Empirical working research integrating OECD ICIO and Eurostat Comext through C++17, Python, fixed-effects econometrics, wild-cluster bootstrap and predictive benchmarking. The project processes 65.27 million raw trade records and uses a 912-observation primary regression panel. [Explore the public project overview](https://muhammad-siddique-research.github.io/#eu-production-networks). The analytical repository remains restricted; the work is not peer-reviewed.
+
+
+Additional representative public repositories demonstrating empirical research, predictive modeling, data engineering, and scientific computing. Each project documents its evidence scope and limitations.
 
 | Research project | Methods & contribution |
 |:---|:---|
