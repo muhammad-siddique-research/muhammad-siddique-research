@@ -50,6 +50,48 @@ Source: [Stanford Education Data Archive (SEDA 2025.2)](https://doi.org/10.25740
 
 The [full evidence exhibit](RESEARCH_EVIDENCE.md) includes four vector figures, five aggregate result tables, the mathematical definition of measurement and decision reliability, nested coefficient accounting, chronological ML evaluation, and capacity/target-specific retrieval contrasts. It provides the supporting evidence for the findings below while preserving the distinction between descriptive associations, prediction and causal identification.
 
+## Mathematical framework
+
+The study separates measurement agreement, econometric stability, and predictive decision performance.
+
+**Measurement disagreement.** For district i and year t, compare the two published achievement estimates on their common scale:
+
+```math
+A_{it}=|Y_{it}^{(OL)}-Y_{it}^{(EB)}|.
+```
+
+**Capacity-constrained decision reliability.** The replacement rate measures the proportion of review slots that change when the achievement estimator changes:
+
+```math
+D_q=1-\frac{|\mathcal{Q}_{q}^{(OL)}\cap\mathcal{Q}_{q}^{(EB)}|}{K_q}.
+```
+
+At 10% mathematics review capacity, the observed replacement rate is 80/952 = 8.40%.
+
+**Econometric specification.** The baseline model conditions on absolute OL achievement and state-by-year fixed effects:
+
+```math
+A_{it}=\beta C_{it}+\gamma|Y_{it}^{(OL)}|+\alpha_{g(i),t}+u_{it}.
+```
+
+Here, count enters as a logarithm. Adding a reported standard-error control yields the exact nested-regression coefficient identity:
+
+```math
+\hat{\beta}=\hat{\beta}_{P}+\hat{\delta}\hat{\pi},\qquad -0.02175730=0.00268499-0.02444229.
+```
+
+**Predictive accuracy versus priority retrieval.** Mean absolute error and lower-tail retrieval evaluate distinct aspects of model performance:
+
+```math
+\mathrm{MAE}=\frac{1}{n}\sum_{i=1}^{n}|Y_i-\hat{Y}_i|.
+```
+
+```math
+\mathrm{Recall}_{q}=\frac{|\mathcal{B}_{q}\cap\widehat{\mathcal{B}}_{q}|}{K_q}.
+```
+
+The observed and predicted lower-tail lists are denoted by B and its predicted counterpart; K is the number of review slots. These equations describe measurement and retrospective decision simulations, not causal estimates or validated intervention effects. See the [full mathematical derivations and empirical results](RESEARCH_EVIDENCE.md).
+
 ## Selected empirical findings
 
 ### 1. Measurement agreement is not decision agreement
