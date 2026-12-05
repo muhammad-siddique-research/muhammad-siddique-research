@@ -1,6 +1,6 @@
-# When Precision Misleads in Education
+# Beyond Predictive Accuracy
 
-**Achievement Measurement, Machine Learning, and the Allocation of Instructional Review Across U.S. School Districts**
+**Educational Measurement, Machine Learning, and Decision Reliability in U.S. School Districts**
 
 **Muhammad Siddique, PhD** | Computational Economics · Quantitative Social Science · Educational Measurement · Responsible AI
 
