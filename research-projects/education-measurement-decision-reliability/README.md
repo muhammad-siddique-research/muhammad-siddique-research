@@ -36,6 +36,20 @@ Source: [Stanford Education Data Archive (SEDA 2025.2)](https://doi.org/10.25740
 | Decision analytics | Bottom-tail retrieval, paired state-clustered loss/retrieval contrasts, 5%, 10%, 20% capacity sensitivity and alternate target rankings |
 | Research quality assurance | 20/20 executed computational checks; separate source-documentation review pending |
 
+## Research evidence gallery
+
+[**Explore the technical research exhibit: figures, tables, mathematical framework and inferential insights**](RESEARCH_EVIDENCE.md)
+
+![Estimator choice changes the review list](figures/review-turnover.svg)
+
+*Figure 1. Review-slot replacement rates across subjects and capacities, 2025. Source: author calculations from SEDA 2025.2.*
+
+![A precise association reverses with a standard-error control](figures/fixed-effects-sensitivity.svg)
+
+*Figure 2. Log assessment-count coefficient sensitivity with 95% state-clustered intervals. Source: author calculations from SEDA 2025.2.*
+
+The [full evidence exhibit](RESEARCH_EVIDENCE.md) includes four vector figures, five aggregate result tables, the mathematical definition of measurement and decision reliability, nested coefficient accounting, chronological ML evaluation, and capacity/target-specific retrieval contrasts. It provides the supporting evidence for the findings below while preserving the distinction between descriptive associations, prediction and causal identification.
+
 ## Selected empirical findings
 
 ### 1. Measurement agreement is not decision agreement
