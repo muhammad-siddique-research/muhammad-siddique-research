@@ -25,22 +25,22 @@ This technical exhibit presents selected aggregate results from the executed SED
 
 *Source:* Author calculations from [SEDA 2025.2](https://doi.org/10.25740/np279jm6134), saved manuscript Table 2 (queue results). Both estimates and subject-specific assessment counts are required. Spearman correlations: mathematics .9908; reading/language arts .9901.
 
-For a review capacity of fraction $q$ among $n$ matched districts, define the number of review slots $K_q$ and estimator-specific list $\mathcal Q_q^{(m)}$:
+For a review capacity of fraction $q$ among $n$ matched districts, define the number of review slots $K_q$ and estimator-specific list $\mathcal{Q}_q^{(m)}$:
 
-$$
+```math
 K_q=\lceil qn\rceil,\qquad
-\mathcal Q_q^{(m)}=\operatorname{Bottom}_{K_q}
-\{Y_i^{(m)}:i\in\mathcal I\},\quad m\in\{OL,EB\}.
-$$
+\mathcal{Q}_q^{(m)}=\mathrm{Bottom}_{K_q}
+\{Y_i^{(m)}:i\in\mathcal{I}\},\quad m\in\{OL,EB\}.
+```
 
 The replacement rate and Jaccard overlap are:
 
-$$
-D_q=1-\frac{|\mathcal Q_q^{(OL)}\cap\mathcal Q_q^{(EB)}|}{K_q},
+```math
+D_q=1-\frac{|\mathcal{Q}_q^{(OL)}\cap\mathcal{Q}_q^{(EB)}|}{K_q},
 \qquad
-J_q=\frac{|\mathcal Q_q^{(OL)}\cap\mathcal Q_q^{(EB)}|}
-{|\mathcal Q_q^{(OL)}\cup\mathcal Q_q^{(EB)}|}.
-$$
+J_q=\frac{|\mathcal{Q}_q^{(OL)}\cap\mathcal{Q}_q^{(EB)}|}
+{|\mathcal{Q}_q^{(OL)}\cup\mathcal{Q}_q^{(EB)}|}.
+```
 
 At 10% mathematics capacity, $D_q=80/952=0.0840$. The 80 entries and 80 exits change the binary selection status of 160 distinct districts. The key inference is that whole-distribution rank agreement does not ensure agreement in a capacity-constrained decision.
 
@@ -67,22 +67,22 @@ At 10% mathematics capacity, $D_q=80/952=0.0840$. The 80 entries and 80 exits ch
 
 Let $A_{it}$ be absolute disagreement in district $i$ and year $t$, $N_{it}$ the assessment count, and $S_{it}$ the adjusted OL standard-error field. Define:
 
-$$
+```math
 A_{it}=|Y_{it}^{(OL)}-Y_{it}^{(EB)}|,\quad
 C_{it}=\log(N_{it}),\quad P_{it}=10S_{it}.
-$$
+```
 
 The state-by-year fixed-effects regression and its nested standard-error-controlled extension are:
 
-$$
+```math
 A_{it}=\beta C_{it}+\gamma|Y_{it}^{(OL)}|
 +\alpha_{g(i),t}+u_{it}.
-$$
+```
 
-$$
+```math
 A_{it}=\beta_P C_{it}+\gamma_P|Y_{it}^{(OL)}|
 +\delta P_{it}+\alpha_{g(i),t}+e_{it}.
-$$
+```
 
 Larger $S_{it}$ denotes greater reported uncertainty (lower precision). State-by-year fixed effects absorb shared state/DC-year conditions. The comparison is a descriptive audit of generated statistics, not a causal model of educational achievement.
 
@@ -104,19 +104,19 @@ Larger $S_{it}$ denotes greater reported uncertainty (lower precision). State-by
 
 ### Exact nested-regression accounting
 
-Following the least-squares covariate-decomposition identity, residualize count and reported uncertainty against the common controls (state-year effects and absolute OL achievement). Denote these residuals by $C^*$ and $P^*$.
+Following the least-squares covariate-decomposition identity, residualize count and reported uncertainty against the common controls (state-year effects and absolute OL achievement). Denote these residuals by $\widetilde{C}$ and $\widetilde{P}$.
 
-$$
-\widehat\beta=\widehat\beta_P+\widehat\delta\widehat\pi,
+```math
+\hat{\beta}=\hat{\beta}_P+\hat{\delta}\hat{\pi},
 \qquad
-\widehat\pi=\frac{(C^*)^\top P^*}{(C^*)^\top C^*}.
-$$
+\hat{\pi}=\frac{(\widetilde{C})^{\top} \widetilde{P}}{(\widetilde{C})^{\top} \widetilde{C}}.
+```
 
 The saved numerical identity is:
 
-$$
+```math
 -0.02175730=0.00268499-0.02444229.
-$$
+```
 
 The residual numerical error is approximately $1.04\times10^{-17}$. All 50 leave-one-state-out estimations retain a negative baseline and a positive adjusted count coefficient. This isolates a mechanical, conditional source of specification sensitivity, not a causal mediation effect.
 
@@ -137,13 +137,13 @@ The predictive task uses lagged district mathematics and reading achievement, lo
 
 *Source:* Author calculations from SEDA 2025.2; saved prediction.csv. All metrics compare predictions against observed OL mathematics estimates. The bottom-decile list contains 903 districts. MAE and RMSE are expressed in cohort-scale units.
 
-$$
-\operatorname{MAE}=\frac1n\sum_i|Y_i-\widehat Y_i|,
+```math
+\mathrm{MAE}=\frac{1}{n}\sum_i|Y_i-\hat{Y}_{i}|,
 \qquad
-\operatorname{Recall}_q=\frac{|\mathcal B_q\cap\widehat{\mathcal B}_q|}{K_q}.
-$$
+\mathrm{Recall}_q=\frac{|\mathcal{B}_q\cap\widehat{\mathcal{B}}_q|}{K_q}.
+```
 
-Here $\mathcal B_q$ is the lower-tail list based on the observed target and $\widehat{\mathcal B}_q$ is the list based on forecasts. Retrieval evaluates agreement with a statistical target, not verified educational need.
+Here $\mathcal{B}_q$ is the lower-tail list based on the observed target and $\widehat{\mathcal{B}}_q$ is the list based on forecasts. Retrieval evaluates agreement with a statistical target, not verified educational need.
 
 Boosting reduces MAE by 1.79% relative to persistence (paired difference −.001725; 95% interval [−.003279, −.000172]) but retrieves 720 rather than 725 of 903 primary review targets. A lower average prediction error is therefore not sufficient evidence of better priority retrieval.
 
