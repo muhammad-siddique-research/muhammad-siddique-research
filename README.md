@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://muhammad-siddique-research.github.io/"><img src="assets/research_profile_banner.svg" width="100%" alt="Muhammad Siddique, PhD — Computational Social Scientist &amp; Economist. Beyond prediction. Toward understanding. Visit my professional website."></a>
+<a href="https://muhammad-siddique-research.github.io/"><img src="assets/a_wide_cinematic_professional_banner_landscape.png" width="100%" alt="Muhammad Siddique, PhD — Economist, Data Scientist and Researcher. From Data to Evidence, for People, Policy, and Prosperity. Visit my professional website."></a>
 
 [**Explore Research**](https://muhammad-siddique-research.github.io/#projects) &nbsp;·&nbsp; [**Academic Foundation**](https://muhammad-siddique-research.github.io/#academic-foundation)
 
