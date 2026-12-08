@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://muhammad-siddique-research.github.io/"><img src="assets/a_wide_cinematic_professional_banner_landscape.png" width="100%" alt="Muhammad Siddique, PhD — Economist, Data Scientist and Researcher. From Data to Evidence, for People, Policy, and Prosperity. Visit my professional website."></a>
+<a href="https://muhammad-siddique-research.github.io/"><img src="assets/Academic%20Data%20Science%20Banner%20with%20U.S.%20Map.png" width="100%" alt="Muhammad Siddique, PhD — Economist, Data Scientist and Researcher. From Data to Evidence, for People, Policy, and Prosperity. Academic banner with Indiana University Bloomington and Judson University marks, a U.S. map and a global research motif. Visit my professional website."></a>
 
 [**Explore Research**](https://muhammad-siddique-research.github.io/#projects) &nbsp;·&nbsp; [**Academic Foundation**](https://muhammad-siddique-research.github.io/#academic-foundation)
 
