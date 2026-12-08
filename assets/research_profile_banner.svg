@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="294" viewBox="0 0 1000 294" role="img" aria-labelledby="title desc">
-<title id="title">Muhammad Siddique, PhD — Economics × Computation</title>
-<desc id="desc">Computational Economist, Data Scientist and Interdisciplinary Quantitative Researcher. Econometrics, Machine Learning and Causal Inference. Theory-Informed Questions, Auditable Models, Evidence-Based Decision-Making and Policy Evaluation. A custom MS monogram integrates neural pathways, a global network and symbolic economic growth.</desc>
+<title id="title">Muhammad Siddique, PhD — Beyond prediction. Toward understanding.</title>
+<desc id="desc">Computational social scientist and economist. Research across economics, finance, responsible AI, data science, education and public policy. Theory-informed questions, auditable models and evidence-based decisions. Original MS monogram with neural pathways and a global network.</desc>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081a2c"/><stop offset=".58" stop-color="#102c43"/><stop offset="1" stop-color="#10434f"/></linearGradient>
 <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dcfff5"/><stop offset=".48" stop-color="#82f5d5"/><stop offset="1" stop-color="#43a9ed"/></linearGradient>
@@ -34,17 +34,17 @@
 <path d="M270 124H208C187 124 179 137 179 149C179 164 192 171 209 171H235C259 171 269 181 269 194C269 207 257 216 237 216H183" fill="none" stroke="url(#mint)" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M22 233Q149 258 294 211" fill="none" stroke="#71dfcc" stroke-width="2.8" stroke-linecap="round"/><circle cx="294" cy="211" r="4" fill="#b8fff0"/>
 </g>
-<rect x="30" y="29" width="4" height="230" rx="2" fill="url(#mint)"/>
+<rect x="30" y="34" width="3" height="226" rx="1.5" fill="url(#mint)"/>
 <g font-family="Arial, Helvetica, sans-serif">
-<text x="51" y="43" font-size="13" font-weight="700" letter-spacing="2.4" fill="#8cf6df">INTERDISCIPLINARY RESEARCH PORTFOLIO</text>
-<text x="50" y="84" font-size="35" font-weight="700" fill="#f7fbff">Muhammad Siddique, PhD</text>
-<text x="51" y="110" font-size="18" font-weight="600" fill="#a2f7df">Computational Economist · Data Scientist</text>
-<text x="51" y="133" font-size="18" font-weight="600" fill="#a2f7df">Interdisciplinary Quantitative Researcher</text>
-<path d="M51 148H621" stroke="#72c9d2" stroke-opacity=".26"/>
-<text x="50" y="181" font-size="29" font-weight="700" fill="#f7fbff">Economics × Computation</text>
-<text x="51" y="205" font-size="17" fill="#dceaf3">Econometrics · Machine Learning · Causal Inference</text>
-<text x="51" y="228" font-size="16" fill="#c9e0e8">Theory-Informed Questions · Auditable Models</text>
-<text x="51" y="249" font-size="16" fill="#c9e0e8">Evidence-Based Decision-Making &amp; Policy Evaluation</text>
-<text x="51" y="274" font-size="15" font-weight="700" fill="#a2f7df">muhammad-siddique-research.github.io</text><path d="M359 269h15m-6-5 6 5-6 5" fill="none" stroke="#a2f7df" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="51" y="48" font-size="12.5" font-weight="700" letter-spacing="2.5" fill="#a2f7df">INTERDISCIPLINARY RESEARCH</text>
+<text x="50" y="91" font-family="Georgia, Times New Roman, serif" font-size="36" font-weight="700" fill="#f7fbff">Muhammad Siddique, PhD</text>
+<text x="51" y="119" font-size="17" fill="#dceaf3">Computational Social Scientist &amp; Economist</text>
+<path d="M51 139H620" stroke="#c7ae76" stroke-opacity=".72"/>
+<text x="50" y="174" font-family="Georgia, Times New Roman, serif" font-size="26" font-weight="700" fill="#f7fbff">Beyond prediction. Toward understanding.</text>
+<text x="51" y="204" font-size="15" fill="#bceee4">Economics &amp; Finance  ·  Responsible AI &amp; Data Science</text>
+<text x="51" y="226" font-size="15" fill="#bceee4">EdTech  ·  Public Policy</text>
+<text x="51" y="250" font-size="12.5" fill="#d2dce5">Theory-informed questions · Auditable models · Evidence-based decisions</text>
+<text x="51" y="273" font-size="13" font-weight="700" fill="#a2f7df">muhammad-siddique-research.github.io</text>
+<path d="M320 268h15m-6-5 6 5-6 5" fill="none" stroke="#a2f7df" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 </g></svg>
